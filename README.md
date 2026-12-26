@@ -24,7 +24,7 @@ npm run dev
 
 ## Screenshots
 
-> TODO: Add 2–3 real screenshots here (home/dashboard, main feature, mobile view) before featuring this project.
+![Restaurant POS preview](docs/screenshots/preview.jpg)
 
 ## Author
 
